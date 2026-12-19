@@ -1,0 +1,153 @@
+{
+ "/images/logo.jpg": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   500
+  ],
+  "base": "/images/_opt/logo.d94b4d70ac",
+  "stamp": "d94b4d70ac"
+ },
+ "/images/og-photo.jpg": {
+  "w": 480,
+  "h": 630,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/og-photo.96a9a4d1fa",
+  "stamp": "96a9a4d1fa"
+ },
+ "/images/post-1.jpg": {
+  "w": 3024,
+  "h": 3780,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200,
+   1600,
+   2048,
+   2400
+  ],
+  "base": "/images/_opt/post-1.271509f919",
+  "stamp": "271509f919"
+ },
+ "/images/post-2.jpg": {
+  "w": 720,
+  "h": 900,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   720
+  ],
+  "base": "/images/_opt/post-2.9db29b192f",
+  "stamp": "9db29b192f"
+ },
+ "/images/post-3.jpg": {
+  "w": 1217,
+  "h": 2160,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200,
+   1217
+  ],
+  "base": "/images/_opt/post-3.d87e6903f2",
+  "stamp": "d87e6903f2"
+ },
+ "/images/post-4.jpg": {
+  "w": 3276,
+  "h": 4096,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200,
+   1600,
+   2048,
+   2400
+  ],
+  "base": "/images/_opt/post-4.b287ec4488",
+  "stamp": "b287ec4488"
+ },
+ "/images/post-5.jpg": {
+  "w": 3276,
+  "h": 4096,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200,
+   1600,
+   2048,
+   2400
+  ],
+  "base": "/images/_opt/post-5.bdedf2b63b",
+  "stamp": "bdedf2b63b"
+ },
+ "/images/post-6.jpg": {
+  "w": 3276,
+  "h": 4096,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200,
+   1600,
+   2048,
+   2400
+  ],
+  "base": "/images/_opt/post-6.d8875289ad",
+  "stamp": "d8875289ad"
+ },
+ "/images/post-7.jpg": {
+  "w": 640,
+  "h": 1136,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640
+  ],
+  "base": "/images/_opt/post-7.0528435844",
+  "stamp": "0528435844"
+ }
+}
